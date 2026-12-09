@@ -4,4 +4,9 @@ title: Contact
 ---
 
 ## E-mail
-sovago.sandor@gmail.com
+<a href="mailto:sovago.sandor@gmail.com">sovago.sandor@gmail.com</a>
+
+## Profiles
+* [Google Scholar](https://scholar.google.com/citations?user=_h3BwIQAAAAJ&hl=en)
+* [LinkedIn](https://www.linkedin.com/in/sandorsovago/)
+* [GitHub](https://github.com/sovagos)
