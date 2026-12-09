@@ -1,16 +1,42 @@
 # Personal academic website, built with Jekyll and GitHub Pages.
-# Based on the workshop template https://github.com/evanwill/workshop-template (cc-by-sa)
+# Originally based on the workshop template https://github.com/evanwill/workshop-template (cc-by-sa)
 
 title: Sándor Sóvágó
 description: >
   Personal website of Sándor Sóvágó: research in applied microeconomics, education policy and school assignment.
 
 url: "https://sovagos.github.io"
+lang: en
 
 author: Sándor Sóvágó
 github_username: sovagos
 
+# Image used for link previews (Slack, Twitter, LinkedIn, ...)
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/IMG_5500-Bearbeitet_potre.jpg
+
+# Structured data for search engines (jekyll-seo-tag)
+social:
+  type: Person
+  name: Sándor Sóvágó
+  links:
+    - https://scholar.google.com/citations?user=_h3BwIQAAAAJ&hl=en
+    - https://www.linkedin.com/in/sandorsovago/
+    - https://github.com/sovagos
+
 # Build settings
 markdown: kramdown
 
-# figure include: {% include image.html file="cat.jpg" alt="kitten" cap="My cat" width="45%" %}
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

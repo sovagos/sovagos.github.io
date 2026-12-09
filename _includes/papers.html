@@ -1,0 +1,38 @@
+{% comment %}
+  Renders a list of research items from _data/research.yml.
+  Usage: {% include papers.html items=site.data.research.publications %}
+{% endcomment %}
+{% for p in include.items %}
+<article class="paper">
+  <h3 class="paper-title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+
+  {% if p.status or p.venue or p.year %}
+  <p class="paper-venue">
+    {% if p.status %}<span class="tag">{{ p.status }}</span>{% endif %}
+    {% if p.venue %}<em>{{ p.venue }}</em>{% endif %}{% if p.venue and p.year %}, {% endif %}{% if p.year %}{{ p.year }}{% endif %}
+  </p>
+  {% endif %}
+
+  {% if p.authors %}
+  <p class="paper-authors">with
+    {% for a in p.authors -%}
+      {%- if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif -%}
+      {%- if forloop.last %}{% elsif forloop.rindex == 2 %}{% if forloop.length > 2 %},{% endif %} and {% else %}, {% endif -%}
+    {%- endfor %}
+  </p>
+  {% endif %}
+
+  {% if p.abstract %}
+  <details>
+    <summary>Abstract</summary>
+    <p>{{ p.abstract }}</p>
+  </details>
+  {% endif %}
+
+  {% if p.media %}
+  <p class="paper-media">Media:
+    {% for m in p.media %}<a href="{{ m.url }}">{{ m.name }}</a>{% endfor %}
+  </p>
+  {% endif %}
+</article>
+{% endfor %}
