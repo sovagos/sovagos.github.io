@@ -4,7 +4,8 @@ title: Teaching
 ---
 
 ### **Current courses**
-  
+* *[ECBS5171](https://ceu.studyguide.timeedit.net/modules/ECBS5171?tab=group-structure&type=CORE)*, CEU
+
 ### **Past courses**
 Undergraduate
   * *[Econometrics for Economics](https://www.rug.nl/ocasys/feb/vak/show?code=EBB814A05)*, BA in Economics, RUG; 2021
@@ -22,7 +23,7 @@ Undergraduate
   * *Linear Algebra I-II*, BSc in Economics, CUB; 2006-2009
   
 Graduate 
-  * *[Advanced Health Systems and Prevention](https://www.rug.nl/ocasys/rug/vak/show?code=CPEHSP002)*, MSc in Clinical and Psycological Epidemiology, RUG; 2020-2021
+  * *[Advanced Health Systems and Prevention](https://www.rug.nl/ocasys/rug/vak/show?code=CPEHSP002)*, MSc in Clinical and Psychological Epidemiology, RUG; 2020-2021
   * *[Public Economics and Social Policy](https://www.rug.nl/ocasys/rug/vak/show?code=EBM108A05)*, MSc in Economics, RUG; 2019-2021
   * *Advanced Methods for Applied Economic Research*, MA in Economics, VU; 2015-2017
   * *Advanced Econometrics III*, MPhil in Econometrics, Tinbergen Institute (TI); 2014
