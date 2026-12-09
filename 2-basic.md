@@ -4,7 +4,7 @@ title: Teaching
 ---
 
 ### **Current courses**
-  * *[Data Analysis 3: Prediction and Introduction to Machine Learning](https://ceu.studyguide.timeedit.net/modules/ECBS5171?tab=group-structure&type=CORE)*, MSc in Business Analytics, CEU; 2026
+  * *[Data Analysis 3: Prediction and Introduction to Machine Learning](https://ceu.studyguide.timeedit.net/modules/ECBS5171?tab=group-structure&type=CORE)*, MSc in Business Data Analytics and AI, CEU; 2027
 
 ### **Past courses**
 Undergraduate
